@@ -31,12 +31,7 @@ SECRET_KEY = os.getenv('SECRET_KEY')
 DEBUG = os.getenv('DEBUG', 'False').lower() in {'true', '1', 'yes'}
 
 ALLOWED_HOSTS = [
-    host.strip()
-    for host in os.getenv(
-        'ALLOWED_HOSTS',
-        'django-project-api-production.up.railway.app,localhost,127.0.0.1',
-    ).split(',')
-    if host.strip()
+    'project-drf-production.up.railway.app'
 ]
 
 
